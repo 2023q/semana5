@@ -1,0 +1,9 @@
+que hace esta ruta: 
+primeramente recibe informacion del cliente, algo como un formulario yluegi la devuelve una 
+respuesta o confirmacion en formato json al ser una ruta post su funcion principales enviar organizacione
+crear datos dentro del servidor.
+
+
+para que podria servir en una aplicacion comunitaria: sirve para aletar si se presenta alguna inseguridad ya que este envia 
+habisos rapidos rapidos si se presenta alguna situacion de emergencia, tambien sugiere si las personas desean enviar propuestas 
+de mejora para su comunidad.

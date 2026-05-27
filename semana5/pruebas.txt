@@ -1,0 +1,10 @@
+al entrar a  http://localhost:3000 se muestra un texto "servidor activo" esto indica que el
+servidor esta funcionando correctamente y la ruta principal tambien.
+
+al entrar a http://localhost:3000/saludo se muestra un saludo " hola comunidad" esto estaria 
+indicando que es una ruta fija, lo que significa que siempre muestra el mismo mensaje sin 
+cambiar.
+
+al entrar a http://localhost:3000/mensaje/juan se muestra un saludo "hola juan" esto demuestra
+el uso de parametros de rut, permitiendo que el servidor procese variables enviadas
+en la url.

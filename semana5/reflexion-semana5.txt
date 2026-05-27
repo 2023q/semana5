@@ -1,0 +1,8 @@
+el uso de las api ayuda a que las comunidades compartan informacion atraves de diferentes platasformas 
+que permite comunicarse y compartir los datos en el tiempo real de una manera estructurada 
+en un espacio comunitario , esto pues facilita que las alertas de emrgencia se ubiquen 
+automaticamente evitando que se distorcione o desorgnize la informacion al estandarizar el formato de los datos
+las comunidades pueden recibir la informacion que se encuentre actualizada ademas
+de permitir que nos lleguen las notificaciones masivas para una respuesta masivas rapida
+de esta manera podemos entonces concluir que las APIs son piezas fundamentales para las 
+organizaciones construir redes de apoyo bien comunicadas.
